@@ -1,0 +1,17 @@
+name: myenv
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - gensim
+  - tqdm
+  - matplotlib
+  - seaborn
+  - wordcloud
+  - pip
+  - pip:
+      - tmtoolkit[recommended,lda,sklearn,gensim,topic_modeling_eval_extra]==0.11.2

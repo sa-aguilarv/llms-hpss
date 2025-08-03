@@ -1,0 +1,13 @@
+# Data
+metadata/
+data/
+results/
+# Environments
+.env/
+env/
+.conda/
+.vscode/
+__pycache__/
+tm4kg/
+# Logs
+logs/
